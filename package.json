@@ -1,0 +1,1 @@
+{"name": "rev-cli", "version": "0.1.0", "bin": {"rev": "./rev.js"}, "main": "rev.js", "author": "Eric Anderson 🦞", "license": "MIT"}
